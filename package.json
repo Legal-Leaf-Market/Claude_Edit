@@ -34,7 +34,7 @@
     "@vercel/analytics": "1.6.1",
     "basic-ftp": "^6.2.0",
     "better-auth": "^1.6.26",
-    "bullmq": "^6.0.9",
+    "bullmq": "^6.9.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
